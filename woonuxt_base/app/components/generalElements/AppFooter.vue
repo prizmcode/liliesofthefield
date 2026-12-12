@@ -89,6 +89,7 @@ const productCategories = ((data.value?.productCategories?.nodes as ProductCateg
               <a href="/contact" class="py-1.5 block">{{ $t('general.contactUs') }}</a>
             </template>
           </ClientOnly>
+          <a href="/scroll-care" class="py-1.5 block">Scroll Care</a>
           <a href="/shipping-returns" class="py-1.5 block">{{ $t('general.shippingReturns') }}</a>
           <a href="/privacy-policy" class="py-1.5 block">{{ $t('general.privacyPolicy') }}</a>
           <a href="/terms-conditions" class="py-1.5 block">{{ $t('general.termsConditions') }}</a>
