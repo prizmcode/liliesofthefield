@@ -37,6 +37,7 @@ export const GUIDE_FONT_GROUPS = [
  "Italic",
  "Blackletter",
  "Uncial",
+ "Sans Serif",
 ] as const;
 export type GuideFontGroup = (typeof GUIDE_FONT_GROUPS)[number];
 
@@ -164,6 +165,28 @@ export const GOOGLE_FONTS: GuideFont[] = [
   xHeightRatio: 0.527,
   defaultSlantAngle: 0,
   group: "Uncial",
+ },
+ {
+  id: "tenor-sans",
+  label: "Tenor Sans",
+  family: "Tenor Sans",
+  googleFamilyParam: "Tenor+Sans",
+  ttfFile: "/fonts/TenorSans-Regular.ttf",
+  xHeightRatio: 0.5,
+  defaultSlantAngle: 0,
+  group: "Sans Serif",
+ },
+ {
+  id: "jost",
+  label: "Jost",
+  family: "Jost",
+  googleFamilyParam: "Jost",
+  // Static 400 instance of Google Fonts' variable Jost[wght].ttf, since
+  // jsPDF can't embed a variable font.
+  ttfFile: "/fonts/Jost-Regular.ttf",
+  xHeightRatio: 0.46,
+  defaultSlantAngle: 0,
+  group: "Sans Serif",
  },
 ];
 

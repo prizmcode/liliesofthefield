@@ -55,7 +55,8 @@ watch(lockAscenderDescender, (locked) => {
  if (locked) descenderH.value = ascenderH.value;
 });
 const showSlant = ref(true);
-const slantAngle = ref(20);
+// Start at the default guide font's own slant so the two match on first load.
+const slantAngle = ref(DEFAULT_GUIDE_FONT.defaultSlantAngle);
 const slantSpacing = ref(5);
 const showCenterLine = ref(false);
 const showRulers = ref(true);
